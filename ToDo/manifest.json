@@ -1,0 +1,44 @@
+ {
+ "name": "NOVA Productivity",
+  "short_name": "NOVA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0c29",
+  "theme_color": "#6b66ff",
+  "description": "Complete productivity suite with tasks, habits, focus mode, and analytics",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "screenshots": [
+    {
+      "src": "screenshots/tasks.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "description": "Task management view"
+    },
+    {
+      "src": "screenshots/habits.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "description": "Habit tracking view"
+    }
+  ]
+}
